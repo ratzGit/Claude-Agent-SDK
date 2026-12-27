@@ -1,8 +1,0 @@
-﻿rank,title,url,hn_discussion_url,points,comments,engagement_ratio,category,is_relative_link_fixed
-1,Frontier AI arrives in laptop-sized open models approximately 11 months later,https://epoch.ai/data-insights/laptop-open-models-eci-gap,https://news.ycombinator.com/item?id=51062875,825,349,0.423,AI/LLM/Agents,False
-20,"Simpler, Faster, Alternative to Nix",https://namios.dev/#,https://news.ycombinator.com/item?id=51060641,336,172,0.512,Developer Tools,False
-25,Abandonment of safe medical advice by LLMs under patient resistance,https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F,https://news.ycombinator.com/item?id=51058031,194,202,1.041,AI/LLM/Agents,False
-16,Project Skymetal: Incrementally Porting Bazel from Java to Rust,https://github.com/bazelbuild/bazel/issues/32824,https://news.ycombinator.com/item?id=51052680,150,25,0.167,Developer Tools,False
-2,Is buffer overflow detection already clean in Qwen3-32B?,https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b,https://news.ycombinator.com/item?id=51066798,129,28,0.217,AI/LLM/Agents,False
-22,C/C++: Faster Than Light Compiler,https://rysana.com/ftlc,https://news.ycombinator.com/item?id=51066178,128,96,0.75,Developer Tools,False
-28,CosyAI: Cooperative Self-Hosting,https://cosyai.org/cooperative-self-hosting/,https://news.ycombinator.com/item?id=51052870,124,37,0.298,AI/LLM/Agents,False
